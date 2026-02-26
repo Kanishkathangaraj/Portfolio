@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KANISHKA T · sandalwood & white portfolio</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Cormorant:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #ffffff;  
+      color: #4a3e32;  
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 1.8rem 2.2rem;
+    }
+    .navbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      background: #ffffff;
+      padding: 0.7rem 2rem;
+      border-radius: 70px;
+      box-shadow: 0 10px 25px rgba(176, 159, 138, 0.15);
+      margin-bottom: 2.2rem;
+      border: 2px solid #d8c9b0;
+    }
+
+    .logo {
+      font-family: 'Cormorant', serif;
+      font-weight: 700;
+      font-size: 2.4rem;
+      color: #8b7a64;  
+      letter-spacing: 0.5px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 0.7rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.05rem;
+      color: #5f5242;
+      padding: 0.6rem 1.3rem;
+      border-radius: 50px;
+      background: #ffffff;
+      border: 2px solid #e5d9ca;
+      transition: all 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-links a:hover {
+      background: #f5eee5;
+      border-color: #b09f8a;
+      color: #3e3328;
+      transform: scale(1.02);
+    }
+
+    .nav-links a.active {
+      background: #d8c9b0;
+      border: 2px solid #b09f8a;
+      color: #2f2a24;
+      font-weight: 700;
+    }
+    .hero-section {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2.8rem;
+      margin: 2.5rem 0 3rem;
+      padding: 2rem 2.8rem;
+      border-radius: 80px;
+      border: 2px solid #d8c9b0;
+      box-shadow: 0 20px 35px rgba(176, 159, 138, 0.1);
+    }
+
+    
+.photo-frame {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 25px rgba(139, 122, 100, 0.2);
+  border: 5px solid #ffffff;
+  background: #faf6f0;
+}
+
+.photo-placeholder {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background-image: url(profile.jpeg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+    .hero-text {
+      flex: 1;
+      background: #faf6f0;
+      padding: 1.5rem 2.5rem;
+      border-radius: 60px;
+      border-left: 6px solid #d8c9b0;
+      border-bottom: 4px solid #c4b29a;
+    }
+
+    .hero-text h2 {
+      font-family: 'Cormorant', serif;
+      font-size: 2.5rem;
+      color: #6b5d4b;
+    }
+    .section-card {
+      background: #ffffff;
+      border-radius: 65px;
+      padding: 2.2rem 2.5rem;
+      margin: 3rem 0;
+      border: 2px solid #d8c9b0;
+      box-shadow: 0 20px 35px rgba(176, 159, 138, 0.08);
+      scroll-margin-top: 100px;
+    }
+
+    .section-title {
+      font-family: 'Cormorant', serif;
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: #6b5d4b;
+      margin-bottom: 1.8rem;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      border-bottom: 3px solid #e5d9ca;
+      padding-bottom: 0.6rem;
+    }
+
+    .section-title i {
+      background: #f5eee5;
+      padding: 0.8rem;
+      border-radius: 60%;
+      color: #8b7a64;
+      font-size: 1.9rem;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+    }
+
+    .sandal-card {
+      background: #faf6f0;
+      border-radius: 45px;
+      padding: 1.8rem;
+      border: 2px solid #d8c9b0;
+      transition: all 0.25s;
+    }
+
+    .sandal-card:hover {
+      border-color: #b09f8a;
+      background: #fffbf5;
+      box-shadow: 0 8px 20px rgba(139, 122, 100, 0.1);
+      
+    }
+
+    .date-tag {
+      background: #f5eee5;
+      border-radius: 40px;
+      padding: 0.3rem 1.4rem;
+      font-weight: 600;
+      display: inline-block;
+      color: #6b5d4b;
+      border: 2px solid #d8c9b0;
+      margin-bottom: 0.7rem;
+    }
+
+    .skill-sandal {
+      background: #f5eee5;
+      border-radius: 40px;
+      padding: 0.5rem 1.4rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      margin: 0.25rem 0.3rem;
+      border: 2px solid #d8c9b0;
+      color: #5f5242;
+    }
+
+    .skill-sandal i {
+      color: #8b7a64;
+    }
+
+    .contact-bar {
+      background: #faf6f0;
+      border-radius: 70px;
+      padding: 1rem 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      border: 2px solid #d8c9b0;
+    }
+
+    .contact-bar a {
+      color: #5f5242;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.1rem;
+      background: #ffffff;
+      padding: 0.6rem 1.6rem;
+      border-radius: 60px;
+      border: 2px solid #d8c9b0;
+      transition: 0.15s;
+    }
+
+    .contact-bar a:hover {
+      background: #f5eee5;
+      border-color: #b09f8a;
+    }
+
+    footer {
+      margin-top: 3rem;
+      text-align: center;
+      color: #8b7a64;
+      border-top: 2px solid #e5d9ca;
+      padding-top: 2rem;
+    }
+
+    .photo-note {
+      font-size: 0.8rem;
+      color: #a08f7a;
+    }
+
+    h3 {
+      color: #6b5d4b;
+    }
+
+    p, li {
+      color: #5f5242;
+    }
+
+    hr {
+      border: 1px solid #e5d9ca;
+    }
+
+    @media (max-width: 750px) {
+      .navbar {
+        flex-direction: column;
+        border-radius: 50px;
+      }
+      .hero-section {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+   
+    <nav class="navbar" id="mainNav">
+      <span class="logo">KANISHKA T</span>
+      <div class="nav-links">
+        <a href="#home" class="nav-item active"><i class="fas fa-home"></i> Home</a>
+        <a href="#education" class="nav-item"><i class="fas fa-graduation-cap"></i> Education</a>
+        <a href="#work" class="nav-item"><i class="fas fa-briefcase"></i> Work</a>
+        <a href="#skills" class="nav-item"><i class="fas fa-code"></i> Skills</a>
+        <a href="#projects" class="nav-item"><i class="fas fa-laptop-code"></i> Projects</a>
+        <a href="#achievements" class="nav-item"><i class="fas fa-medal"></i> Achievements</a>
+        <a href="#contact" class="nav-item"><i class="fas fa-address-card"></i> Contact</a>
+      </div>
+    </nav>
+
+    <section id="home" class="hero-section" style="scroll-margin-top: 100px;">
+      <div class="photo-frame">
+        <div class="photo-placeholder">
+          <div class="img"></div>
+        </div>
+      </div>
+      <div class="hero-text">
+        <h2><i class="fas fa-circle" style="color:#b09f8a;"></i> KANISHKA T</h2>
+        <p><i class="fas fa-phone-alt" style="color:#b09f8a;"></i> +91 9943032055  &nbsp; | &nbsp; <i class="fas fa-envelope" style="color:#b09f8a;"></i> kanishkathangaraj5@gmail.com</p>
+        <p><i class="fab fa-linkedin" style="color:#b09f8a;"></i> linkedin.com/in/kanishka-t-b06613292</p>
+        <p style="margin-top: 0.7rem;"><i class="fas fa-bullseye" style="color:#b09f8a;"></i> Full Stack · Cloud · ML · UI/UX · Cyber</p>
+      </div>
+    </section>
+
+    <section id="education" class="section-card">
+      <div class="section-title"><i class="fas fa-graduation-cap"></i> Education</div>
+      <div class="grid-2">
+        <div class="sandal-card">
+          <div style="font-family: 'Cormorant', serif; font-weight: 700; font-size: 1.7rem; color: #6b5d4b;">B.Tech IT</div>
+          <p>K.S.Rangasamy College of Technology<br>2023 – Present | CGPA: 8.45 (5th sem)</p>
+        </div>
+        <div class="sandal-card">
+          <div style="font-weight: 700; font-size:1.3rem;">Higher Secondary (12th)</div>
+          <p>Bharathi Matric HSS · 2022–23<br>80% | Cutoff 143.5</p>
+          <hr>
+          <div style="font-weight: 700;">Secondary (10th)</div>
+          <p>Bharathi Matric HSS · 2020–21<br>100%</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section-card">
+      <div class="section-title"><i class="fas fa-briefcase"></i> Work Experience</div>
+      <div class="grid-2">
+        <div class="sandal-card">
+          <span class="date-tag"><i class="far fa-calendar-alt"></i> Sep 2025 – Oct 2025</span>
+          <h3>UI/UX Intern – Azhizen Solutions</h3>
+          <ul style="list-style-type: none; margin-top:0.5rem;">
+            <li><i class="fas fa-paint-brush" style="color:#b09f8a;"></i> Ecommerce website, dynamic UI, real‑time data flow.</li>
+            <li><i class="fas fa-plug" style="color:#b09f8a;"></i> Integrated APIs & databases, end‑to‑end functionality.</li>
+          </ul>
+        </div>
+        <div class="sandal-card">
+          <span class="date-tag"><i class="far fa-calendar-alt"></i> Apr 2025 – Jun 2025</span>
+          <h3>Cybersecurity Virtual Intern – Zscaler</h3>
+          <ul style="list-style-type: none;">
+            <li><i class="fas fa-shield-alt" style="color:#b09f8a;"></i> Threat modeling, vuln. assessment, incident response.</li>
+            <li><i class="fas fa-network-wired" style="color:#b09f8a;"></i> Firewall architecture & Zero Trust technologies.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section-card">
+      <div class="section-title"><i class="fas fa-code"></i> Technical Skills</div>
+      <div style="display: flex; flex-wrap: wrap; gap: 2rem;">
+        <div style="flex:1;">
+          <h4 style="color:#6b5d4b;">Languages</h4>
+          <div>
+            <span class="skill-sandal"><i class="fab fa-python"></i> Python</span>
+            <span class="skill-sandal"><i class="fas fa-database"></i> SQL</span>
+            <span class="skill-sandal"><i class="fab fa-java"></i> Java</span>
+            <span class="skill-sandal"><i class="fas fa-code"></i> C</span>
+          </div>
+        </div>
+        <div style="flex:1;">
+          <h4 style="color:#6b5d4b;">Cloud & IAM</h4>
+          <div>
+            <span class="skill-sandal"><i class="fas fa-cloud"></i> GCP Console</span>
+            <span class="skill-sandal"><i class="fas fa-server"></i> VM Instances</span>
+            <span class="skill-sandal"><i class="fas fa-cogs"></i> Compute Engine</span>
+            <span class="skill-sandal"><i class="fas fa-key"></i> Basic IAM</span>
+          </div>
+        </div>
+        <div style="flex:1;">
+          <h4 style="color:#6b5d4b;">Web & DB</h4>
+          <div>
+            <span class="skill-sandal"><i class="fab fa-html5"></i> HTML</span>
+            <span class="skill-sandal"><i class="fab fa-css3-alt"></i> CSS</span>
+            <span class="skill-sandal"><i class="fab fa-js"></i> JavaScript</span>
+            <span class="skill-sandal"><i class="fas fa-database"></i> MySQL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section-card">
+      <div class="section-title"><i class="fas fa-laptop-code"></i> Projects</div>
+      <div class="grid-3">
+        <div class="sandal-card">
+          <i class="fas fa-pencil-ruler" style="font-size:2.2rem; color:#b09f8a;"></i>
+          <h3>UI/UX Design (Internship Project)</h3>
+          <p>Wireframing, prototyping, user research, Figma – design attractive & easy apps.</p>
+        </div>
+        <div class="sandal-card">
+          <i class="fas fa-mug-hot" style="font-size:2.2rem; color:#b09f8a;"></i>
+          <h3>Coffee Corner Website</h3>
+          <p>Responsive HTML/CSS, menu/offers, order enquiry form, mobile friendly.</p>
+        </div>
+        <div class="sandal-card">
+          <i class="fas fa-trophy" style="font-size:2.2rem; color:#b09f8a;"></i>
+          <h3>Smart India Hackathon</h3>
+          <p>Round 1 selection · problem analysis & solution dev.</p>
+          <span class="date-tag">Blue Eye Technology paper at CIT</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="achievements" class="section-card">
+      <div class="section-title"><i class="fas fa-medal"></i> Achievements & Credentials</div>
+      <div style="display: flex; flex-wrap: wrap; gap: 2rem;">
+        <div class="sandal-card" style="flex:1;">
+          <h3><i class="fas fa-star"></i> Highlights</h3>
+          <ul style="list-style-type: none;">
+            <li><i class="fas fa-check-circle" style="color:#b09f8a;"></i> Smart India Hackathon – Round 1</li>
+            <li><i class="fas fa-chalkboard-teacher" style="color:#b09f8a;"></i> Ethical Hacking workshop @ Kongu Engg (Mar 2024)</li>
+            <li><i class="fas fa-file-powerpoint" style="color:#b09f8a;"></i> “Blue Eye Technology” paper at CIT (Feb 2025)</li>
+          </ul>
+        </div>
+        <div class="sandal-card" style="flex:1;">
+          <h3><i class="fas fa-certificate"></i> Certifications & Badges</h3>
+          <div>
+            <div><i class="fas fa-badge-check" style="color:#b09f8a;"></i> Generative AI – Oracle Cloud</div>
+            <div><i class="fas fa-badge-check" style="color:#b09f8a;"></i> OS Basics – Cisco</div>
+            <div><i class="fas fa-badge-check" style="color:#b09f8a;"></i> Practical Cyber Security – NPTEL</div>
+            <div><i class="fas fa-badge-check" style="color:#b09f8a;"></i> Automation Explorer – UiPath</div>
+            <div><i class="fas fa-badge-check" style="color:#b09f8a;"></i> EduSkills Zscaler Zero Trust</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-card" style="scroll-margin-top: 100px;">
+      <div class="section-title"><i class="fas fa-address-card"></i> Contact & details</div>
+      <div class="contact-bar">
+        <a href="tel:+919943032055"><i class="fas fa-phone-alt"></i> +91 9943032055</a>
+        <a href="mailto:kanishkathangaraj5@gmail.com"><i class="fas fa-envelope"></i> kanishkathangaraj5</a>
+        <a href="https://www.linkedin.com/in/kanishka-t-b06613292/" target="_blank"><i class="fab fa-linkedin"></i> linkedin/kanishka-t</a>
+      </div>
+      <p style="text-align: center; margin-top: 1.5rem; color:#8b7a64;">
+    </section>
+  </div>
+</body>
+</html>
